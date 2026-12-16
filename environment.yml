@@ -1,0 +1,7 @@
+name: mystarlings
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip: [pandas, numpy, scipy, soundfile, librosa, matplotlib,
+          scikit-learn, umap-learn, hdbscan, perch-hoplite, tensorflow, ipykernel]
